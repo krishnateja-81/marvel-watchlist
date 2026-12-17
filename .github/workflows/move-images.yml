@@ -1,0 +1,33 @@
+name: Organize watchlist images
+on:
+  push:
+    branches: [master]
+    paths: ['.github/workflows/move-images.yml']
+permissions:
+  contents: write
+jobs:
+  organize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move images and update the catalog and banner
+        run: |
+          set -euo pipefail
+          mkdir images
+          git mv -- *.jpg images/
+          sed -i 's|"img": "|"img": "images/|g' catalog.js
+          sed -i 's|url(26.jpg)|url(images/26.jpg)|g' index.html
+          node --check catalog.js
+          python3 - <<'PY'
+          import json, pathlib
+          entries = json.loads(pathlib.Path('catalog.js').read_text().split('=', 1)[1].strip().rstrip(';'))
+          paths = {item['img'] for item in entries}
+          assert len(entries) == 47
+          assert pathlib.Path('index.html').read_text().count('url(images/26.jpg)') == 2
+          assert paths | {'images/26.jpg'} == {str(p) for p in pathlib.Path('images').glob('*.jpg')}
+          PY
+          git add catalog.js index.html
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Move posters and banner into images and update their paths"
+          git push origin HEAD:master
