@@ -7,7 +7,7 @@ const catalog=[
   "episodes": 0,
   "year": "2000",
   "phase": 0,
-  "img": "p201.jpg",
+  "img": "images/p201.jpg",
   "type": "Movies",
   "mins": 104,
   "star": true
@@ -20,7 +20,7 @@ const catalog=[
   "episodes": 0,
   "year": "2003",
   "phase": 0,
-  "img": "p202.jpg",
+  "img": "images/p202.jpg",
   "type": "Movies",
   "mins": 134,
   "star": true
@@ -33,7 +33,7 @@ const catalog=[
   "episodes": 0,
   "year": "2008",
   "phase": 1,
-  "img": "1.jpg",
+  "img": "images/1.jpg",
   "type": "Movies",
   "mins": 126,
   "star": false
@@ -46,7 +46,7 @@ const catalog=[
   "episodes": 0,
   "year": "2008",
   "phase": 1,
-  "img": "2.jpg",
+  "img": "images/2.jpg",
   "type": "Movies",
   "mins": 112,
   "star": false
@@ -59,7 +59,7 @@ const catalog=[
   "episodes": 0,
   "year": "2010",
   "phase": 1,
-  "img": "3.jpg",
+  "img": "images/3.jpg",
   "type": "Movies",
   "mins": 124,
   "star": false
@@ -72,7 +72,7 @@ const catalog=[
   "episodes": 0,
   "year": "2011",
   "phase": 1,
-  "img": "4.jpg",
+  "img": "images/4.jpg",
   "type": "Movies",
   "mins": 115,
   "star": false
@@ -85,7 +85,7 @@ const catalog=[
   "episodes": 0,
   "year": "2011",
   "phase": 1,
-  "img": "5.jpg",
+  "img": "images/5.jpg",
   "type": "Movies",
   "mins": 124,
   "star": true
@@ -98,7 +98,7 @@ const catalog=[
   "episodes": 0,
   "year": "2012",
   "phase": 1,
-  "img": "6.jpg",
+  "img": "images/6.jpg",
   "type": "Movies",
   "mins": 143,
   "star": true
@@ -111,7 +111,7 @@ const catalog=[
   "episodes": 0,
   "year": "2013",
   "phase": 2,
-  "img": "7.jpg",
+  "img": "images/7.jpg",
   "type": "Movies",
   "mins": 130,
   "star": false
@@ -124,7 +124,7 @@ const catalog=[
   "episodes": 0,
   "year": "2013",
   "phase": 2,
-  "img": "8.jpg",
+  "img": "images/8.jpg",
   "type": "Movies",
   "mins": 112,
   "star": false
@@ -137,7 +137,7 @@ const catalog=[
   "episodes": 0,
   "year": "2014",
   "phase": 2,
-  "img": "9.jpg",
+  "img": "images/9.jpg",
   "type": "Movies",
   "mins": 136,
   "star": false
@@ -150,7 +150,7 @@ const catalog=[
   "episodes": 0,
   "year": "2014",
   "phase": 2,
-  "img": "10.jpg",
+  "img": "images/10.jpg",
   "type": "Movies",
   "mins": 121,
   "star": false
@@ -163,7 +163,7 @@ const catalog=[
   "episodes": 0,
   "year": "2015",
   "phase": 2,
-  "img": "11.jpg",
+  "img": "images/11.jpg",
   "type": "Movies",
   "mins": 141,
   "star": false
@@ -176,7 +176,7 @@ const catalog=[
   "episodes": 0,
   "year": "2015",
   "phase": 2,
-  "img": "12.jpg",
+  "img": "images/12.jpg",
   "type": "Movies",
   "mins": 117,
   "star": false
@@ -189,7 +189,7 @@ const catalog=[
   "episodes": 0,
   "year": "2016",
   "phase": 3,
-  "img": "13.jpg",
+  "img": "images/13.jpg",
   "type": "Movies",
   "mins": 147,
   "star": false
@@ -202,7 +202,7 @@ const catalog=[
   "episodes": 0,
   "year": "2016",
   "phase": 3,
-  "img": "14.jpg",
+  "img": "images/14.jpg",
   "type": "Movies",
   "mins": 115,
   "star": false
@@ -215,7 +215,7 @@ const catalog=[
   "episodes": 0,
   "year": "2017",
   "phase": 3,
-  "img": "15.jpg",
+  "img": "images/15.jpg",
   "type": "Movies",
   "mins": 136,
   "star": false
@@ -228,7 +228,7 @@ const catalog=[
   "episodes": 0,
   "year": "2017",
   "phase": 3,
-  "img": "16.jpg",
+  "img": "images/16.jpg",
   "type": "Movies",
   "mins": 133,
   "star": false
@@ -241,7 +241,7 @@ const catalog=[
   "episodes": 0,
   "year": "2017",
   "phase": 3,
-  "img": "17.jpg",
+  "img": "images/17.jpg",
   "type": "Movies",
   "mins": 130,
   "star": false
@@ -254,7 +254,7 @@ const catalog=[
   "episodes": 0,
   "year": "2018",
   "phase": 3,
-  "img": "18.jpg",
+  "img": "images/18.jpg",
   "type": "Movies",
   "mins": 134,
   "star": false
@@ -267,7 +267,7 @@ const catalog=[
   "episodes": 0,
   "year": "2018",
   "phase": 3,
-  "img": "19.jpg",
+  "img": "images/19.jpg",
   "type": "Movies",
   "mins": 149,
   "star": true
@@ -280,7 +280,7 @@ const catalog=[
   "episodes": 0,
   "year": "2018",
   "phase": 3,
-  "img": "20.jpg",
+  "img": "images/20.jpg",
   "type": "Movies",
   "mins": 118,
   "star": false
@@ -293,7 +293,7 @@ const catalog=[
   "episodes": 0,
   "year": "2019",
   "phase": 3,
-  "img": "21.jpg",
+  "img": "images/21.jpg",
   "type": "Movies",
   "mins": 123,
   "star": false
@@ -306,7 +306,7 @@ const catalog=[
   "episodes": 0,
   "year": "2019",
   "phase": 3,
-  "img": "22.jpg",
+  "img": "images/22.jpg",
   "type": "Movies",
   "mins": 181,
   "star": true
@@ -319,7 +319,7 @@ const catalog=[
   "episodes": 0,
   "year": "2019",
   "phase": 3,
-  "img": "23.jpg",
+  "img": "images/23.jpg",
   "type": "Movies",
   "mins": 129,
   "star": false
@@ -332,7 +332,7 @@ const catalog=[
   "episodes": 9,
   "year": "2021",
   "phase": 4,
-  "img": "t40.jpg",
+  "img": "images/t40.jpg",
   "type": "Series",
   "mins": 0,
   "star": false
@@ -345,7 +345,7 @@ const catalog=[
   "episodes": 6,
   "year": "2021",
   "phase": 4,
-  "img": "t41.jpg",
+  "img": "images/t41.jpg",
   "type": "Series",
   "mins": 0,
   "star": false
@@ -358,7 +358,7 @@ const catalog=[
   "episodes": 6,
   "year": "2021",
   "phase": 4,
-  "img": "p87.jpg",
+  "img": "images/p87.jpg",
   "type": "Series",
   "mins": 0,
   "star": true
@@ -371,7 +371,7 @@ const catalog=[
   "episodes": 0,
   "year": "2021",
   "phase": 4,
-  "img": "p24.jpg",
+  "img": "images/p24.jpg",
   "type": "Movies",
   "mins": 134,
   "star": false
@@ -384,7 +384,7 @@ const catalog=[
   "episodes": 0,
   "year": "2021",
   "phase": 4,
-  "img": "p25.jpg",
+  "img": "images/p25.jpg",
   "type": "Movies",
   "mins": 132,
   "star": true
@@ -397,7 +397,7 @@ const catalog=[
   "episodes": 0,
   "year": "2021",
   "phase": 4,
-  "img": "p26.jpg",
+  "img": "images/p26.jpg",
   "type": "Movies",
   "mins": 156,
   "star": false
@@ -410,7 +410,7 @@ const catalog=[
   "episodes": 6,
   "year": "2021",
   "phase": 4,
-  "img": "t44.jpg",
+  "img": "images/t44.jpg",
   "type": "Series",
   "mins": 0,
   "star": false
@@ -423,7 +423,7 @@ const catalog=[
   "episodes": 0,
   "year": "2021",
   "phase": 4,
-  "img": "p27.jpg",
+  "img": "images/p27.jpg",
   "type": "Movies",
   "mins": 148,
   "star": true
@@ -436,7 +436,7 @@ const catalog=[
   "episodes": 0,
   "year": "2022",
   "phase": 4,
-  "img": "p28.jpg",
+  "img": "images/p28.jpg",
   "type": "Movies",
   "mins": 126,
   "star": true
@@ -449,7 +449,7 @@ const catalog=[
   "episodes": 0,
   "year": "2022",
   "phase": 4,
-  "img": "p29.jpg",
+  "img": "images/p29.jpg",
   "type": "Movies",
   "mins": 119,
   "star": false
@@ -462,7 +462,7 @@ const catalog=[
   "episodes": 0,
   "year": "2022",
   "phase": 4,
-  "img": "p30.jpg",
+  "img": "images/p30.jpg",
   "type": "Movies",
   "mins": 161,
   "star": true
@@ -475,7 +475,7 @@ const catalog=[
   "episodes": 0,
   "year": "2023",
   "phase": 5,
-  "img": "p31.jpg",
+  "img": "images/p31.jpg",
   "type": "Movies",
   "mins": 124,
   "star": false
@@ -488,7 +488,7 @@ const catalog=[
   "episodes": 0,
   "year": "2023",
   "phase": 5,
-  "img": "p32.jpg",
+  "img": "images/p32.jpg",
   "type": "Movies",
   "mins": 150,
   "star": false
@@ -501,7 +501,7 @@ const catalog=[
   "episodes": 6,
   "year": "2023",
   "phase": 4,
-  "img": "p75.jpg",
+  "img": "images/p75.jpg",
   "type": "Series",
   "mins": 0,
   "star": true
@@ -514,7 +514,7 @@ const catalog=[
   "episodes": 0,
   "year": "2023",
   "phase": 5,
-  "img": "p33.jpg",
+  "img": "images/p33.jpg",
   "type": "Movies",
   "mins": 105,
   "star": false
@@ -527,7 +527,7 @@ const catalog=[
   "episodes": 0,
   "year": "2024",
   "phase": 5,
-  "img": "p34.jpg",
+  "img": "images/p34.jpg",
   "type": "Movies",
   "mins": 128,
   "star": true
@@ -540,7 +540,7 @@ const catalog=[
   "episodes": 0,
   "year": "2025",
   "phase": 5,
-  "img": "p35.jpg",
+  "img": "images/p35.jpg",
   "type": "Movies",
   "mins": 118,
   "star": true
@@ -553,7 +553,7 @@ const catalog=[
   "episodes": 0,
   "year": "2025",
   "phase": 5,
-  "img": "p36.jpg",
+  "img": "images/p36.jpg",
   "type": "Movies",
   "mins": 127,
   "star": true
@@ -566,7 +566,7 @@ const catalog=[
   "episodes": 0,
   "year": "2025",
   "phase": 6,
-  "img": "p37.jpg",
+  "img": "images/p37.jpg",
   "type": "Movies",
   "mins": 115,
   "star": true
@@ -579,7 +579,7 @@ const catalog=[
   "episodes": 0,
   "year": "2026",
   "phase": 6,
-  "img": "p38.jpg",
+  "img": "images/p38.jpg",
   "type": "Movies",
   "mins": 145,
   "star": false
@@ -592,7 +592,7 @@ const catalog=[
   "episodes": 8,
   "year": "2026",
   "phase": 6,
-  "img": "t62.jpg",
+  "img": "images/t62.jpg",
   "type": "Series",
   "mins": 0,
   "star": true
@@ -605,7 +605,7 @@ const catalog=[
   "episodes": 0,
   "year": "2026",
   "phase": 6,
-  "img": "p203.jpg",
+  "img": "images/p203.jpg",
   "type": "Movies",
   "mins": 0,
   "star": false
