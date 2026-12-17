@@ -1,0 +1,32 @@
+name: Import Marvel Watchlist
+on:
+  push:
+    branches: [master]
+    paths:
+      - watchlist.zip.b64
+      - .github/workflows/import.yml
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and extract the original site
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! -f watchlist.zip.b64 ]]; then exit 0; fi
+          archive="$RUNNER_TEMP/watchlist.zip"
+          tr -d '[:space:]' < watchlist.zip.b64 | base64 --decode > "$archive"
+          echo "8aef8f6b99fe8320871d06ec4f639423d58bd889045ca67ff43d11a99e0f752a  $archive" | sha256sum -c -
+          unzip -q "$archive"
+          node --check catalog.js
+          test -s index.html
+          git rm watchlist.zip.b64
+          touch .nojekyll
+          git add .nojekyll index.html catalog.js a.ttf *.jpg
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Import Marvel watchlist, catalog, posters and font for Pages"
+          git push origin HEAD:master
